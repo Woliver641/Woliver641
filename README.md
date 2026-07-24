@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 <!--
-**Woliver641/Woliver641** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**duelmachov2/duelmachov2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
